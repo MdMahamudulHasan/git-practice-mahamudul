@@ -1,9 +1,17 @@
 from datetime import date
-from utils import add, subtract, multiply
+from utils import add, subtract, multiply, safe_divide
 
 print("Name: Md Mahamudul Hasan")
 print("Today's Date:", date.today())
 
-print("Addition:", add(10, 5))
-print("Subtraction:", subtract(10, 5))
-print("Multiplication:", multiply(10, 5))
+try:
+    a = 10
+    b = 5
+
+    print("Addition:", add(a, b))
+    print("Subtraction:", subtract(a, b))
+    print("Multiplication:", multiply(a, b))
+    print("Division:", safe_divide(a, b))
+
+except ValueError as error:
+    print("Error:", error)
