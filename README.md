@@ -1,19 +1,37 @@
 # Git Practice Project
 
+A practical Git and GitHub project for Module 8.
+
 ## Student Information
 
-**Name:** Md Mahamudul Hasan
+- **Name:** Md Mahamudul Hasan
+- **Course:** Git & GitHub Practical
+- **Module:** 8
 
-## Project Description
+## Project Overview
 
-This is a practical Git and GitHub project created for Module 8.
-
-The project demonstrates basic Git operations including repository initialization, commits, branching, merging, and pushing code to GitHub.
+This project demonstrates fundamental Git and GitHub workflows through a simple Python calculator application.
 
 ## Features
 
-- Basic Python program
-- Calculator functions
+- Display student name
+- Display current date
+- Addition
+- Subtraction
+- Multiplication
 - Error handling
-- Git branching and merging
-- GitHub repository management
+- Git branching
+- Branch merging
+- GitHub integration
+
+## Project Structure
+
+```text
+git-practice-mahamudul/
+├── README.md
+├── .gitignore
+├── src/
+│   ├── main.py
+│   └── utils.py
+└── docs/
+    └── project-description.md
