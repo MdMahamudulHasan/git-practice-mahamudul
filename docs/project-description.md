@@ -34,3 +34,10 @@ The project demonstrates:
 - Python
 - Git
 - GitHub
+
+## How to Run
+
+Open a terminal in the project directory and run:
+
+```bash
+python src/main.py
