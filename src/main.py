@@ -13,5 +13,7 @@ try:
     print("Multiplication:", multiply(a, b))
     print("Division:", safe_divide(a, b))
 
+    print("\nCalculator operations completed successfully.")
+
 except ValueError as error:
     print("Error:", error)
